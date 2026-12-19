@@ -5,7 +5,10 @@
     <featureManager>
         <feature>jakartaee-11.0</feature>
         <feature>microProfile-7.1</feature>
+        <feature>appSecurity-6.0</feature>
     </featureManager>
+
+    <webAppSecurity allowInMemoryIdentityStores="true"/>
 
 
     <!-- This template enables security. To get the full use of all the capabilities, a keystore and user registry are required. -->
