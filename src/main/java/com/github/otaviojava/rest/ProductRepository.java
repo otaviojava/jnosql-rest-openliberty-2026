@@ -76,13 +76,4 @@ public interface ProductRepository {
     )
     @Path("")
     Page<Product> findAll(PageRequest pageRequest);
-
-
-    @Operation(
-            summary = "search products",
-            description = "retrieves products based on the given restriction."
-    )
-    @Path("search")
-    @Find
-    List<Product> search(Restriction<Product> restriction);
 }
