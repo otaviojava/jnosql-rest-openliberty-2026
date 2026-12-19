@@ -123,10 +123,12 @@ List the products:
 curl "http://localhost:9080/jnosql-rest-openliberty/api/products"
 ----
 
+You can also open the list in a browser: http://localhost:9080/jnosql-rest-openliberty/api/products[http://localhost:9080/jnosql-rest-openliberty/api/products^]
+
 The server also exposes MicroProfile OpenAPI (feature `microProfile-7.1`):
 
-* Interactive UI: http://localhost:9080/openapi/ui/
-* Specification: http://localhost:9080/openapi
+* Interactive UI: http://localhost:9080/openapi/ui/[http://localhost:9080/openapi/ui/^]
+* Specification: http://localhost:9080/openapi[http://localhost:9080/openapi^]
 
 Use the UI to inspect the generated operations, request schemas, response DTOs, and pagination parameters.
 OpenAPI is optional for Eclipse JNoSQL REST: the endpoints work without it.
